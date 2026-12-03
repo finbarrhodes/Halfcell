@@ -1,7 +1,7 @@
 {
   "pf_mpc": {
-    "computed_at": "2026-10-13T10:46:35.451916+00:00",
-    "git_sha": "a537cd5494406bd38fc59991d86bab88e8833ebf",
+    "computed_at": "2026-12-03T04:34:35.624581+00:00",
+    "git_sha": "19910ec9f233f464a980df89636fea1f864641d5",
     "engine": "00584c9010f0",
     "packages": {
       "numpy": "2.4.6",
@@ -15,15 +15,15 @@
       "pyarrow": "25.0.1"
     },
     "data_mtimes": {
-      "auctions.parquet": 1791886744.4721172,
-      "bess_fleet_capacity.parquet": 1791886556.4334526,
-      "forecast_walk_forward.parquet": 1791886556.4374526,
-      "forecast_walk_forward_early.parquet": 1791886556.4414525,
-      "generation_daily.parquet": 1791886745.659115,
-      "market_index.parquet": 1791886745.4511154,
-      "response_delivery.parquet": 1791886750.4671059,
-      "system_prices.parquet": 1791886745.4991152,
-      "wind_forecast.parquet": 1791886556.4894526
+      "auctions.parquet": 1796271489.4397128,
+      "bess_fleet_capacity.parquet": 1796271314.6815705,
+      "forecast_walk_forward.parquet": 1796271314.6855705,
+      "forecast_walk_forward_early.parquet": 1796271314.6885705,
+      "generation_daily.parquet": 1796271489.6627173,
+      "market_index.parquet": 1796271489.5227146,
+      "response_delivery.parquet": 1796271491.2527483,
+      "system_prices.parquet": 1796271489.546715,
+      "wind_forecast.parquet": 1796271314.7305706
     },
     "params": {
       "power_mw": 50.0,
@@ -43,34 +43,34 @@
       "horizon": 96,
       "pre_eac_rule": "d1",
       "start_date": "2021-09-16",
-      "end_date": "2026-10-12",
+      "end_date": "2026-12-02",
       "price_shrink": 1.0
     },
     "summary": {
-      "total_gross": 31041378.0,
-      "total_cycling_cost": 836001.0,
-      "total_net": 30205377.0,
-      "years_covered": 5.07,
-      "days_covered": 1853,
-      "annualised_net": 5953866.0,
-      "annualised_per_mw": 119077.0,
+      "total_gross": 32235177.0,
+      "total_cycling_cost": 850546.0,
+      "total_net": 31384631.0,
+      "years_covered": 5.21,
+      "days_covered": 1904,
+      "annualised_net": 6020607.0,
+      "annualised_per_mw": 120412.0,
       "breakdown": {
-        "DCH": 1779668.0,
-        "DCL": 7892026.0,
-        "DMH": 306735.0,
-        "DML": 1231734.0,
-        "DRH": -621602.0,
-        "DRL": 2557142.0,
-        "Arbitrage": 17895674.0
+        "DCH": 1819262.0,
+        "DCL": 7935428.0,
+        "DMH": 308379.0,
+        "DML": 1313444.0,
+        "DRH": -680470.0,
+        "DRL": 3221900.0,
+        "Arbitrage": 18317234.0
       },
       "top_service": "Arbitrage",
-      "fr_mw": 38.08269175636189,
-      "arb_mw": 10.416151323847355,
-      "total_mwh_cycled": 252928.9,
-      "total_delivery_mwh": 25738.0,
+      "fr_mw": 38.257895250874334,
+      "arb_mw": 10.23398834249646,
+      "total_mwh_cycled": 257355.9,
+      "total_delivery_mwh": 26159.5,
       "pre_eac_rule": "d1",
       "include_arbitrage": true,
-      "fr_blocks_committed": 10329,
+      "fr_blocks_committed": 10628,
       "soe_breach_periods": 73,
       "soe_breach_blocks": 65,
       "solve_failures": 0,
@@ -82,24 +82,24 @@
       "forecast_vintages": true,
       "credit_recovery": "any",
       "block_start_margin": true,
-      "reserve_discharge_share": 0.0844,
-      "reserve_to_absorbed": 0.2375,
-      "reserve_sell_price": 89.75,
-      "reserve_buy_price": 76.91,
-      "trading_sell_price": 148.77,
-      "trading_buy_price": 89.1
+      "reserve_discharge_share": 0.0845,
+      "reserve_to_absorbed": 0.237,
+      "reserve_sell_price": 90.86,
+      "reserve_buy_price": 80.32,
+      "trading_sell_price": 149.79,
+      "trading_buy_price": 89.79
     },
     "scenarios": {
       "arb_only": {
-        "total_gross": 17279408.0,
-        "total_cycling_cost": 1036284.0,
-        "total_net": 16243125.0,
-        "years_covered": 5.07,
-        "days_covered": 1853,
-        "annualised_net": 3201728.0,
-        "annualised_per_mw": 64035.0,
+        "total_gross": 17728223.0,
+        "total_cycling_cost": 1059084.0,
+        "total_net": 16669139.0,
+        "years_covered": 5.21,
+        "days_covered": 1904,
+        "annualised_net": 3197691.0,
+        "annualised_per_mw": 63954.0,
         "breakdown": {
-          "Arbitrage": 17279408.0,
+          "Arbitrage": 17728223.0,
           "DCH": 0.0,
           "DCL": 0.0,
           "DMH": 0.0,
@@ -110,7 +110,7 @@
         "top_service": "Arbitrage",
         "fr_mw": 0.0,
         "arb_mw": 50.0,
-        "total_mwh_cycled": 345427.9,
+        "total_mwh_cycled": 353027.9,
         "total_delivery_mwh": 0.0,
         "pre_eac_rule": "d1",
         "include_arbitrage": true,
@@ -130,36 +130,36 @@
         "reserve_to_absorbed": null,
         "reserve_sell_price": null,
         "reserve_buy_price": null,
-        "trading_sell_price": 143.54,
-        "trading_buy_price": 84.18
+        "trading_sell_price": 145.17,
+        "trading_buy_price": 85.47
       },
       "fr_only": {
-        "total_gross": 21621250.0,
-        "total_cycling_cost": 365720.0,
-        "total_net": 21255529.0,
-        "years_covered": 5.07,
-        "days_covered": 1853,
-        "annualised_net": 4189737.0,
-        "annualised_per_mw": 83795.0,
+        "total_gross": 22627218.0,
+        "total_cycling_cost": 373453.0,
+        "total_net": 22253765.0,
+        "years_covered": 5.21,
+        "days_covered": 1904,
+        "annualised_net": 4269006.0,
+        "annualised_per_mw": 85380.0,
         "breakdown": {
-          "DCH": 2334544.0,
-          "DCL": 9630808.0,
-          "DMH": 311837.0,
-          "DML": 1714262.0,
-          "DRH": -1212452.0,
-          "DRL": 3767503.0,
-          "Arbitrage": 5074748.0
+          "DCH": 2377354.0,
+          "DCL": 9691717.0,
+          "DMH": 310606.0,
+          "DML": 1831098.0,
+          "DRH": -1302396.0,
+          "DRL": 4446662.0,
+          "Arbitrage": 5272177.0
         },
         "top_service": "DCL",
-        "fr_mw": 43.643065646508404,
-        "arb_mw": 3.9393193477504758,
-        "total_mwh_cycled": 82454.4,
-        "total_delivery_mwh": 39452.4,
+        "fr_mw": 43.737299463179355,
+        "arb_mw": 3.838660184407622,
+        "total_mwh_cycled": 84369.3,
+        "total_delivery_mwh": 40115.1,
         "pre_eac_rule": "d1",
         "include_arbitrage": false,
-        "fr_blocks_committed": 11057,
-        "soe_breach_periods": 162,
-        "soe_breach_blocks": 93,
+        "fr_blocks_committed": 11362,
+        "soe_breach_periods": 163,
+        "soe_breach_blocks": 94,
         "solve_failures": 0,
         "auction_share_cap": 0.2,
         "delivery_modelled": true,
@@ -169,18 +169,18 @@
         "forecast_vintages": true,
         "credit_recovery": null,
         "block_start_margin": true,
-        "reserve_discharge_share": 0.6784,
-        "reserve_to_absorbed": 0.5158,
-        "reserve_sell_price": 71.93,
-        "reserve_buy_price": 94.7,
-        "trading_sell_price": 94.65,
-        "trading_buy_price": 113.25
+        "reserve_discharge_share": 0.6823,
+        "reserve_to_absorbed": 0.5192,
+        "reserve_sell_price": 73.55,
+        "reserve_buy_price": 96.18,
+        "trading_sell_price": 94.64,
+        "trading_buy_price": 114.32
       }
     }
   },
   "naive_mpc": {
-    "computed_at": "2026-10-13T11:05:43.475461+00:00",
-    "git_sha": "a537cd5494406bd38fc59991d86bab88e8833ebf",
+    "computed_at": "2026-12-03T04:46:19.056097+00:00",
+    "git_sha": "19910ec9f233f464a980df89636fea1f864641d5",
     "engine": "00584c9010f0",
     "packages": {
       "numpy": "2.4.6",
@@ -194,15 +194,15 @@
       "pyarrow": "25.0.1"
     },
     "data_mtimes": {
-      "auctions.parquet": 1791886744.4721172,
-      "bess_fleet_capacity.parquet": 1791886556.4334526,
-      "forecast_walk_forward.parquet": 1791886556.4374526,
-      "forecast_walk_forward_early.parquet": 1791886556.4414525,
-      "generation_daily.parquet": 1791886745.659115,
-      "market_index.parquet": 1791886745.4511154,
-      "response_delivery.parquet": 1791886750.4671059,
-      "system_prices.parquet": 1791886745.4991152,
-      "wind_forecast.parquet": 1791886556.4894526
+      "auctions.parquet": 1796271489.4397128,
+      "bess_fleet_capacity.parquet": 1796271314.6815705,
+      "forecast_walk_forward.parquet": 1796271314.6855705,
+      "forecast_walk_forward_early.parquet": 1796271314.6885705,
+      "generation_daily.parquet": 1796271489.6627173,
+      "market_index.parquet": 1796271489.5227146,
+      "response_delivery.parquet": 1796271491.2527483,
+      "system_prices.parquet": 1796271489.546715,
+      "wind_forecast.parquet": 1796271314.7305706
     },
     "params": {
       "power_mw": 50.0,
@@ -222,36 +222,36 @@
       "horizon": 96,
       "pre_eac_rule": "d1",
       "start_date": "2021-09-16",
-      "end_date": "2026-10-12",
+      "end_date": "2026-12-02",
       "price_shrink": 0.5
     },
     "summary": {
-      "total_gross": 24258050.0,
-      "total_cycling_cost": 664124.0,
-      "total_net": 23593926.0,
-      "years_covered": 5.07,
-      "days_covered": 1853,
-      "annualised_net": 4650665.0,
-      "annualised_per_mw": 93013.0,
+      "total_gross": 25323776.0,
+      "total_cycling_cost": 675622.0,
+      "total_net": 24648154.0,
+      "years_covered": 5.21,
+      "days_covered": 1904,
+      "annualised_net": 4728329.0,
+      "annualised_per_mw": 94567.0,
       "breakdown": {
-        "DCH": 2046780.0,
-        "DCL": 8827467.0,
-        "DMH": 301017.0,
-        "DML": 1515462.0,
-        "DRH": -945846.0,
-        "DRL": 3160988.0,
-        "Arbitrage": 9352182.0
+        "DCH": 2090588.0,
+        "DCL": 8879777.0,
+        "DMH": 299937.0,
+        "DML": 1619915.0,
+        "DRH": -1035026.0,
+        "DRL": 3829431.0,
+        "Arbitrage": 9639153.0
       },
       "top_service": "Arbitrage",
-      "fr_mw": 41.77821019920236,
-      "arb_mw": 6.250549247796348,
-      "total_mwh_cycled": 189451.5,
-      "total_delivery_mwh": 31923.1,
+      "fr_mw": 41.91836876708913,
+      "arb_mw": 6.1047793891206545,
+      "total_mwh_cycled": 192734.3,
+      "total_delivery_mwh": 32473.0,
       "pre_eac_rule": "d1",
       "include_arbitrage": true,
-      "fr_blocks_committed": 10875,
-      "soe_breach_periods": 168,
-      "soe_breach_blocks": 127,
+      "fr_blocks_committed": 11179,
+      "soe_breach_periods": 170,
+      "soe_breach_blocks": 129,
       "solve_failures": 0,
       "auction_share_cap": 0.2,
       "delivery_modelled": true,
@@ -261,24 +261,24 @@
       "forecast_vintages": true,
       "credit_recovery": "any",
       "block_start_margin": true,
-      "reserve_discharge_share": 0.2107,
-      "reserve_to_absorbed": 0.387,
-      "reserve_sell_price": 82.93,
-      "reserve_buy_price": 81.93,
-      "trading_sell_price": 141.26,
-      "trading_buy_price": 122.64
+      "reserve_discharge_share": 0.2115,
+      "reserve_to_absorbed": 0.3866,
+      "reserve_sell_price": 84.4,
+      "reserve_buy_price": 84.75,
+      "trading_sell_price": 141.88,
+      "trading_buy_price": 122.9
     },
     "scenarios": {
       "arb_only": {
-        "total_gross": 7334573.0,
-        "total_cycling_cost": 1064868.0,
-        "total_net": 6269705.0,
-        "years_covered": 5.07,
-        "days_covered": 1853,
-        "annualised_net": 1235839.0,
-        "annualised_per_mw": 24717.0,
+        "total_gross": 7567187.0,
+        "total_cycling_cost": 1089328.0,
+        "total_net": 6477859.0,
+        "years_covered": 5.21,
+        "days_covered": 1904,
+        "annualised_net": 1242667.0,
+        "annualised_per_mw": 24853.0,
         "breakdown": {
-          "Arbitrage": 7334573.0,
+          "Arbitrage": 7567187.0,
           "DCH": 0.0,
           "DCL": 0.0,
           "DMH": 0.0,
@@ -289,7 +289,7 @@
         "top_service": "Arbitrage",
         "fr_mw": 0.0,
         "arb_mw": 50.0,
-        "total_mwh_cycled": 354956.1,
+        "total_mwh_cycled": 363109.5,
         "total_delivery_mwh": 0.0,
         "pre_eac_rule": "d1",
         "include_arbitrage": true,
@@ -309,36 +309,36 @@
         "reserve_to_absorbed": null,
         "reserve_sell_price": null,
         "reserve_buy_price": null,
-        "trading_sell_price": 131.42,
-        "trading_buy_price": 99.7
+        "trading_sell_price": 133.11,
+        "trading_buy_price": 101.06
       },
       "fr_only": {
-        "total_gross": 21621250.0,
-        "total_cycling_cost": 365720.0,
-        "total_net": 21255529.0,
-        "years_covered": 5.07,
-        "days_covered": 1853,
-        "annualised_net": 4189737.0,
-        "annualised_per_mw": 83795.0,
+        "total_gross": 22627218.0,
+        "total_cycling_cost": 373453.0,
+        "total_net": 22253765.0,
+        "years_covered": 5.21,
+        "days_covered": 1904,
+        "annualised_net": 4269006.0,
+        "annualised_per_mw": 85380.0,
         "breakdown": {
-          "DCH": 2334544.0,
-          "DCL": 9630808.0,
-          "DMH": 311837.0,
-          "DML": 1714262.0,
-          "DRH": -1212452.0,
-          "DRL": 3767503.0,
-          "Arbitrage": 5074748.0
+          "DCH": 2377354.0,
+          "DCL": 9691717.0,
+          "DMH": 310606.0,
+          "DML": 1831098.0,
+          "DRH": -1302396.0,
+          "DRL": 4446662.0,
+          "Arbitrage": 5272177.0
         },
         "top_service": "DCL",
-        "fr_mw": 43.643065646508404,
-        "arb_mw": 3.9393193477504758,
-        "total_mwh_cycled": 82454.4,
-        "total_delivery_mwh": 39452.4,
+        "fr_mw": 43.737299463179355,
+        "arb_mw": 3.838660184407622,
+        "total_mwh_cycled": 84369.3,
+        "total_delivery_mwh": 40115.1,
         "pre_eac_rule": "d1",
         "include_arbitrage": false,
-        "fr_blocks_committed": 11057,
-        "soe_breach_periods": 162,
-        "soe_breach_blocks": 93,
+        "fr_blocks_committed": 11362,
+        "soe_breach_periods": 163,
+        "soe_breach_blocks": 94,
         "solve_failures": 0,
         "auction_share_cap": 0.2,
         "delivery_modelled": true,
@@ -348,18 +348,18 @@
         "forecast_vintages": true,
         "credit_recovery": null,
         "block_start_margin": true,
-        "reserve_discharge_share": 0.6784,
-        "reserve_to_absorbed": 0.5158,
-        "reserve_sell_price": 71.93,
-        "reserve_buy_price": 94.7,
-        "trading_sell_price": 94.65,
-        "trading_buy_price": 113.25
+        "reserve_discharge_share": 0.6823,
+        "reserve_to_absorbed": 0.5192,
+        "reserve_sell_price": 73.55,
+        "reserve_buy_price": 96.18,
+        "trading_sell_price": 94.64,
+        "trading_buy_price": 114.32
       }
     }
   },
   "ml_mpc": {
-    "computed_at": "2026-10-13T11:29:07.482535+00:00",
-    "git_sha": "a537cd5494406bd38fc59991d86bab88e8833ebf",
+    "computed_at": "2026-12-03T05:01:53.559401+00:00",
+    "git_sha": "19910ec9f233f464a980df89636fea1f864641d5",
     "engine": "00584c9010f0",
     "packages": {
       "numpy": "2.4.6",
@@ -373,15 +373,15 @@
       "pyarrow": "25.0.1"
     },
     "data_mtimes": {
-      "auctions.parquet": 1791886744.4721172,
-      "bess_fleet_capacity.parquet": 1791886556.4334526,
-      "forecast_walk_forward.parquet": 1791886556.4374526,
-      "forecast_walk_forward_early.parquet": 1791886556.4414525,
-      "generation_daily.parquet": 1791886745.659115,
-      "market_index.parquet": 1791886745.4511154,
-      "response_delivery.parquet": 1791886750.4671059,
-      "system_prices.parquet": 1791886745.4991152,
-      "wind_forecast.parquet": 1791886556.4894526
+      "auctions.parquet": 1796271489.4397128,
+      "bess_fleet_capacity.parquet": 1796271314.6815705,
+      "forecast_walk_forward.parquet": 1796271314.6855705,
+      "forecast_walk_forward_early.parquet": 1796271314.6885705,
+      "generation_daily.parquet": 1796271489.6627173,
+      "market_index.parquet": 1796271489.5227146,
+      "response_delivery.parquet": 1796271491.2527483,
+      "system_prices.parquet": 1796271489.546715,
+      "wind_forecast.parquet": 1796271314.7305706
     },
     "params": {
       "power_mw": 50.0,
@@ -401,7 +401,7 @@
       "horizon": 96,
       "pre_eac_rule": "d1",
       "start_date": "2021-09-16",
-      "end_date": "2026-10-12",
+      "end_date": "2026-12-02",
       "price_shrink": 0.5,
       "ml_model_type": "rf",
       "forecast_validation": "walk-forward",
@@ -409,32 +409,32 @@
       "test_start": "2025-03-01"
     },
     "summary": {
-      "total_gross": 25009033.0,
-      "total_cycling_cost": 595235.0,
-      "total_net": 24413799.0,
-      "years_covered": 5.07,
-      "days_covered": 1853,
-      "annualised_net": 4812272.0,
-      "annualised_per_mw": 96245.0,
+      "total_gross": 26048197.0,
+      "total_cycling_cost": 603722.0,
+      "total_net": 25444475.0,
+      "years_covered": 5.21,
+      "days_covered": 1904,
+      "annualised_net": 4881089.0,
+      "annualised_per_mw": 97622.0,
       "breakdown": {
-        "DCH": 2124555.0,
-        "DCL": 9135652.0,
-        "DMH": 317713.0,
-        "DML": 1511970.0,
-        "DRH": -925669.0,
-        "DRL": 3287012.0,
-        "Arbitrage": 9557800.0
+        "DCH": 2168826.0,
+        "DCL": 9194020.0,
+        "DMH": 316465.0,
+        "DML": 1623047.0,
+        "DRH": -1016795.0,
+        "DRL": 3970992.0,
+        "Arbitrage": 9791642.0
       },
       "top_service": "Arbitrage",
-      "fr_mw": 42.44950427314411,
-      "arb_mw": 5.501155695579515,
-      "total_mwh_cycled": 165132.5,
-      "total_delivery_mwh": 33279.1,
+      "fr_mw": 42.585367732323185,
+      "arb_mw": 5.350770383490849,
+      "total_mwh_cycled": 167318.1,
+      "total_delivery_mwh": 33922.5,
       "pre_eac_rule": "d1",
       "include_arbitrage": true,
-      "fr_blocks_committed": 10966,
-      "soe_breach_periods": 235,
-      "soe_breach_blocks": 146,
+      "fr_blocks_committed": 11272,
+      "soe_breach_periods": 238,
+      "soe_breach_blocks": 149,
       "solve_failures": 0,
       "auction_share_cap": 0.2,
       "delivery_modelled": true,
@@ -444,24 +444,24 @@
       "forecast_vintages": true,
       "credit_recovery": "any",
       "block_start_margin": true,
-      "reserve_discharge_share": 0.2254,
-      "reserve_to_absorbed": 0.3577,
-      "reserve_sell_price": 83.48,
-      "reserve_buy_price": 80.62,
-      "trading_sell_price": 134.44,
-      "trading_buy_price": 109.65
+      "reserve_discharge_share": 0.228,
+      "reserve_to_absorbed": 0.3584,
+      "reserve_sell_price": 85.18,
+      "reserve_buy_price": 81.41,
+      "trading_sell_price": 134.53,
+      "trading_buy_price": 109.91
     },
     "scenarios": {
       "arb_only": {
-        "total_gross": 9030258.0,
-        "total_cycling_cost": 859133.0,
-        "total_net": 8171126.0,
-        "years_covered": 5.07,
-        "days_covered": 1853,
-        "annualised_net": 1610633.0,
-        "annualised_per_mw": 32213.0,
+        "total_gross": 9043544.0,
+        "total_cycling_cost": 859703.0,
+        "total_net": 8183841.0,
+        "years_covered": 5.21,
+        "days_covered": 1904,
+        "annualised_net": 1569931.0,
+        "annualised_per_mw": 31399.0,
         "breakdown": {
-          "Arbitrage": 9030258.0,
+          "Arbitrage": 9043544.0,
           "DCH": 0.0,
           "DCL": 0.0,
           "DMH": 0.0,
@@ -472,7 +472,7 @@
         "top_service": "Arbitrage",
         "fr_mw": 0.0,
         "arb_mw": 50.0,
-        "total_mwh_cycled": 286377.5,
+        "total_mwh_cycled": 286567.5,
         "total_delivery_mwh": 0.0,
         "pre_eac_rule": "d1",
         "include_arbitrage": true,
@@ -492,36 +492,36 @@
         "reserve_to_absorbed": null,
         "reserve_sell_price": null,
         "reserve_buy_price": null,
-        "trading_sell_price": 132.18,
-        "trading_buy_price": 90.6
+        "trading_sell_price": 132.25,
+        "trading_buy_price": 90.64
       },
       "fr_only": {
-        "total_gross": 21621250.0,
-        "total_cycling_cost": 365720.0,
-        "total_net": 21255529.0,
-        "years_covered": 5.07,
-        "days_covered": 1853,
-        "annualised_net": 4189737.0,
-        "annualised_per_mw": 83795.0,
+        "total_gross": 22627218.0,
+        "total_cycling_cost": 373453.0,
+        "total_net": 22253765.0,
+        "years_covered": 5.21,
+        "days_covered": 1904,
+        "annualised_net": 4269006.0,
+        "annualised_per_mw": 85380.0,
         "breakdown": {
-          "DCH": 2334544.0,
-          "DCL": 9630808.0,
-          "DMH": 311837.0,
-          "DML": 1714262.0,
-          "DRH": -1212452.0,
-          "DRL": 3767503.0,
-          "Arbitrage": 5074748.0
+          "DCH": 2377354.0,
+          "DCL": 9691717.0,
+          "DMH": 310606.0,
+          "DML": 1831098.0,
+          "DRH": -1302396.0,
+          "DRL": 4446662.0,
+          "Arbitrage": 5272177.0
         },
         "top_service": "DCL",
-        "fr_mw": 43.643065646508404,
-        "arb_mw": 3.9393193477504758,
-        "total_mwh_cycled": 82454.4,
-        "total_delivery_mwh": 39452.4,
+        "fr_mw": 43.737299463179355,
+        "arb_mw": 3.838660184407622,
+        "total_mwh_cycled": 84369.3,
+        "total_delivery_mwh": 40115.1,
         "pre_eac_rule": "d1",
         "include_arbitrage": false,
-        "fr_blocks_committed": 11057,
-        "soe_breach_periods": 162,
-        "soe_breach_blocks": 93,
+        "fr_blocks_committed": 11362,
+        "soe_breach_periods": 163,
+        "soe_breach_blocks": 94,
         "solve_failures": 0,
         "auction_share_cap": 0.2,
         "delivery_modelled": true,
@@ -531,31 +531,31 @@
         "forecast_vintages": true,
         "credit_recovery": null,
         "block_start_margin": true,
-        "reserve_discharge_share": 0.6784,
-        "reserve_to_absorbed": 0.5158,
-        "reserve_sell_price": 71.93,
-        "reserve_buy_price": 94.7,
-        "trading_sell_price": 94.65,
-        "trading_buy_price": 113.25
+        "reserve_discharge_share": 0.6823,
+        "reserve_to_absorbed": 0.5192,
+        "reserve_sell_price": 73.55,
+        "reserve_buy_price": 96.18,
+        "trading_sell_price": 94.64,
+        "trading_buy_price": 114.32
       }
     },
     "model_metrics": {
       "walk_forward": {
-        "rmse": 48.59,
-        "mae": 31.43,
+        "rmse": 48.58,
+        "mae": 31.42,
         "spearman": 0.792,
-        "spike_rmse": 110.06,
-        "n_samples": 88249,
+        "spike_rmse": 110.0,
+        "n_samples": 88345,
         "spread_bias": -31.49,
-        "spread_mae": 45.36
+        "spread_mae": 45.35
       },
       "early": {
-        "rmse": 57.83,
+        "rmse": 57.82,
         "mae": 38.19,
-        "spearman": 0.732,
-        "spike_rmse": 132.83,
-        "n_samples": 88249,
-        "spread_bias": -28.79,
+        "spearman": 0.733,
+        "spike_rmse": 132.75,
+        "n_samples": 88345,
+        "spread_bias": -28.77,
         "spread_mae": 48.48
       },
       "folds": [
@@ -831,109 +831,122 @@
           "n_samples": 2016,
           "spread_bias": -30.33,
           "spread_mae": 57.2
+        },
+        {
+          "origin": "2026-12-01",
+          "train_start": "2019-01-19",
+          "predicts_until": "2026-12-02",
+          "train_rows": 135350,
+          "rmse": 32.98,
+          "mae": 23.46,
+          "spearman": 0.695,
+          "spike_rmse": 70.54,
+          "n_samples": 96,
+          "spread_bias": -35.94,
+          "spread_mae": 35.94
         }
       ],
       "fixed_split": {
         "train": {
-          "rmse": 18.68,
-          "mae": 7.29,
+          "rmse": 18.67,
+          "mae": 7.3,
           "spearman": 0.984,
           "n_samples": 104634,
-          "spike_rmse": 51.33,
-          "spread_bias": -26.05,
-          "spread_mae": 26.28
+          "spike_rmse": 51.32,
+          "spread_bias": -26.09,
+          "spread_mae": 26.32
         },
         "test": {
-          "rmse": 36.48,
-          "mae": 27.05,
-          "spearman": 0.629,
-          "n_samples": 28366,
-          "spike_rmse": 58.84,
-          "spread_bias": -18.0,
-          "spread_mae": 31.47
+          "rmse": 37.05,
+          "mae": 27.54,
+          "spearman": 0.696,
+          "n_samples": 30812,
+          "spike_rmse": 57.88,
+          "spread_bias": -16.49,
+          "spread_mae": 32.21
         }
       }
     },
     "feature_importances": [
       {
         "feature": "apx_lag_1d",
-        "importance": 0.25084114697729426
+        "importance": 0.2490675428699832
       },
       {
         "feature": "prev_day_mean",
-        "importance": 0.14608214820299947
+        "importance": 0.1457411083165694
       },
       {
         "feature": "prev_day_max",
-        "importance": 0.06361307942565901
+        "importance": 0.06357638504196048
       },
       {
         "feature": "apx_lag_2d",
-        "importance": 0.059464385533719535
+        "importance": 0.060950266074205735
       },
       {
         "feature": "apx_lag_7d",
-        "importance": 0.044469497379083636
+        "importance": 0.04498868558906634
       },
       {
         "feature": "sp_sin",
-        "importance": 0.04108053450128574
+        "importance": 0.04105911536480392
       },
       {
         "feature": "sp_cos",
-        "importance": 0.0366956345037414
+        "importance": 0.03683935744518981
       },
       {
         "feature": "apx_lag_14d",
-        "importance": 0.03530970857566077
+        "importance": 0.0350073259897148
       },
       {
         "feature": "prev_day_min",
-        "importance": 0.035284221557517606
+        "importance": 0.034819258873143695
       },
       {
         "feature": "rolling_7d_mean",
-        "importance": 0.026955021946237882
-      },
-      {
-        "feature": "doy_cos",
-        "importance": 0.019954585006268982
+        "importance": 0.02647250818494204
       },
       {
         "feature": "gen_fossil_frac",
-        "importance": 0.01980515717596551
+        "importance": 0.01994725311273615
       },
       {
         "feature": "gen_gas",
-        "importance": 0.019508579679420542
+        "importance": 0.019879813980546883
+      },
+      {
+        "feature": "doy_cos",
+        "importance": 0.019805129568622612
       },
       {
         "feature": "gen_pumped_storage",
-        "importance": 0.018603815730670943
+        "importance": 0.018361049352568052
       },
       {
         "feature": "gen_renewable_frac",
-        "importance": 0.018340721091176536
+        "importance": 0.018029578104464837
       },
       {
         "feature": "prev_day_std",
-        "importance": 0.016868645240189304
+        "importance": 0.01716963293843899
       },
       {
         "feature": "gen_nuclear",
-        "importance": 0.015178131832087991
-      },
-      {
-        "feature": "doy_sin",
-        "importance": 0.01363566330653838
+        "importance": 0.015421300824783336
       },
       {
         "feature": "gen_solar",
-        "importance": 0.012998183666353228
+        "importance": 0.013595416994452904
+      },
+      {
+        "feature": "doy_sin",
+        "importance": 0.013440917862348304
       },
       {
         "feature": "gen_other",
-        "importance": 0.012563011051967363
+        "importance": 0.012818215531678672
       }
     ]
   }

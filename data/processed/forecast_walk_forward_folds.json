@@ -273,5 +273,20 @@
       "spread_bias": -30.33,
       "spread_mae": 57.2
     }
+  },
+  {
+    "origin": "2026-12-01",
+    "predicts_until": "2026-12-02",
+    "train_start": "2019-01-19",
+    "train_rows": 135350,
+    "metrics": {
+      "rmse": 32.98,
+      "mae": 23.46,
+      "spearman": 0.695,
+      "n_samples": 96,
+      "spike_rmse": 70.54,
+      "spread_bias": -35.94,
+      "spread_mae": 35.94
+    }
   }
 ]
